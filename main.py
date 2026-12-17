@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""The Cold-Email Subject Line Formula.
+"""The Cold-Email Subject Line Formula, a make.fun bounty entry.
 
 Writes one reusable fill-in subject-line formula plus one filled
 example to entry.txt in the output directory.
